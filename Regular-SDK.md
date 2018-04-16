@@ -2,10 +2,12 @@
 The regular API SDK uses strictly defined classes to wrap the data from the API.
 
 ### Main Classes
+
+#### Servicepoint
 ```php
 new Servicepoint()
 ```
-Used by [```$api->findeServicepoints(...)```](regular-sdk/findServicepoints)
+Returned by [```$api->findeServicepoints(...)```](#findservicepoints)
  - `id` : int
  - `name` : string
  - `distance` : int
