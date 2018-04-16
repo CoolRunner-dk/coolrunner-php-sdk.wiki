@@ -1,13 +1,19 @@
 ## Structure
 The regular API SDK uses strictly defined classes to wrap the data from the API.
 
+## Definition
+
+`$api` refers to an instance of the API singleton  
+`$<classname>` refers to any instance of the class matching the variable name
+
 ### Main Classes
 
 #### Servicepoint
 ```php
 new Servicepoint()
 ```
-Returned by [```$api->findeServicepoints(...)```](#findservicepoints)
+Returned by [```$api->findeServicepoints(...)```](#findservicepoints)  
+Properties:
  - `id` : int
  - `name` : string
  - `distance` : int
@@ -18,6 +24,7 @@ Returned by [```$api->findeServicepoints(...)```](#findservicepoints)
 ```php
 new Shipment()
 ```
+Properties:
  - `length` : int
  - `width` : int
  - `height` : int
