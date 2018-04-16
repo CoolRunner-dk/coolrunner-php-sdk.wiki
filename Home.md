@@ -1,1 +1,4 @@
-Welcome to the CoolRunner-PHP-SDK wiki!
+# Welcome
+
+Table of contents:
+ - [Installation](installation)
