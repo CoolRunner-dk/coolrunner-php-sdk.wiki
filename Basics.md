@@ -16,7 +16,7 @@ $api = CoolRunnerSDK\API::load($email, $token, $developer_id);
 ```
 
 ### Light API with loose models 
-<small>(associative arrays, stdClass objects or raw JSON depending on you configuration)</small>
+<small>(associative arrays, stdClass objects or raw JSON depending on your configuration)</small>
 ```php
 $email = '<your email here>';
 $token = '<your token here>';
