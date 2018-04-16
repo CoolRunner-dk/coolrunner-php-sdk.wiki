@@ -13,6 +13,8 @@ Table of contents:
          - [``$api->getShipment(...)``](regular-api/getShipment)
          - [``$api->getShipmentLabel(...)``](regular-api/getShipmentLabel)
          - [``$api->getShipmentTracking(...)``](regular-api/getShipmentTracking)
+     - Classes
+         - Product
  - [Light API](light-api)
      - Methods:
          - [``$api->get(...)``](light-api/get)
