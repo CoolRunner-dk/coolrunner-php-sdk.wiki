@@ -64,3 +64,24 @@ __Example:__
 ```php
 $servicepoint = $api->getServicepoint('dao',6039); // Returns the DAO servicepoint with id 6039
 ```
+
+### [Products/Get](https://docs.coolrunner.dk/v3/#get-3)
+```php
+/**
+* Get all products available from one country to another
+* 
+* @param string $from_country_code
+* @param string $to_country_code
+*
+* @return bool|CountryList|CarrierList[]|false
+*
+* @see https://docs.coolrunner.dk/v3/#get-3 CoolRunner API v3 Docs Products/Get
+*/
+public function getProducts($from_country_code, $to_country_code = '') {..} : CountryList|CarrierList[]
+```
+__Example:__
+```php
+$countrylist = $api->getProducts('DK'); // Returns a list of countries with carriers and products available in the country
+
+$carrierlist = $api->getProducts('DK','SE'); // Returns a list of carriers and products available from the origin country to the receiving
+```
