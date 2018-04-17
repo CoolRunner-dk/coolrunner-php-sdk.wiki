@@ -5,7 +5,7 @@ Table of contents:
  - [Basic Usage](basics)
  - [Regular SDK](regular-sdk)
      - [Methods](regular-sdk-methods):
-         - [``$api->get(...)``](regular-api-get)
+         - [``$api->get(...)``](regular-sdk-methods#get)
          - [``$api->findServicepoints(...)``](regular-sdk-findServicepoints)
          - [``$api->getServicepoint(...)``](regular-sdk-getServicepoint)
          - [``$api->getProducts(...)``](regular-sdk-getProducts)
