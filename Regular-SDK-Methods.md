@@ -4,3 +4,4 @@ This method is a general purpose cURL handler with a custom response object, whi
 ```php
 $api->get($url, $method, $data, $enc_type) : CurlResponse
 ```
+<sub>Please see [the full reference](classes-curlresponse) for CurlResponse</sub>
