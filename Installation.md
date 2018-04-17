@@ -1,5 +1,5 @@
 Composer
 
 ```php
-composer require coolrunner/sdk-v3
+composer require coolrunner/php-sdk
 ```
