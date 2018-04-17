@@ -4,7 +4,7 @@ Table of contents:
  - [Installation](installation)
  - [Basic Usage](basics)
  - [Regular SDK](regular-sdk)
-     - Methods:
+     - [Methods](regular-sdk-methods):
          - [``$api->get(...)``](regular-api-get)
          - [``$api->findServicepoints(...)``](regular-sdk-findServicepoints)
          - [``$api->getServicepoint(...)``](regular-sdk-getServicepoint)
