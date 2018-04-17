@@ -5,14 +5,14 @@ Table of contents:
  - [Basic Usage](basics)
  - [Regular SDK](regular-sdk)
      - Methods:
-         - [``$api->get(...)``](regular-api/get)
-         - [``$api->findServicepoints(...)``](regular-sdk/findServicepoints)
-         - [``$api->getServicepoint(...)``](regular-sdk/getServicepoint)
-         - [``$api->getProducts(...)``](regular-sdk/getProducts)
-         - [``$api->createShipment(...)``](regular-sdk/createShipment)
-         - [``$api->getShipment(...)``](regular-sdk/getShipment)
-         - [``$api->getShipmentLabel(...)``](regular-sdk/getShipmentLabel)
-         - [``$api->getShipmentTracking(...)``](regular-sdk/getShipmentTracking)
+         - [``$api->get(...)``](regular-api/-get)
+         - [``$api->findServicepoints(...)``](regular-sdk-findServicepoints)
+         - [``$api->getServicepoint(...)``](regular-sdk-getServicepoint)
+         - [``$api->getProducts(...)``](regular-sdk-getProducts)
+         - [``$api->createShipment(...)``](regular-sdk-createShipment)
+         - [``$api->getShipment(...)``](regular-sdk-getShipment)
+         - [``$api->getShipmentLabel(...)``](regular-sdk-getShipmentLabel)
+         - [``$api->getShipmentTracking(...)``](regular-sdk-getShipmentTracking)
      - Classes
          - Product
  - [Light API](light-api)
