@@ -1,9 +1,9 @@
 __ToC:__
- - 
- - 
- - 
- - 
- - 
+ - [Installation](installation)
+ - [Basic Usage](basics)
+ - [Regular SDK](regular-sdk)
+     - [Methods](regular-sdk-methods)  
+       [``$api->get(...)``](regular-sdk-methods#get)
  - 
  - 
  - 
